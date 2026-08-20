@@ -206,14 +206,39 @@ Fast, responsive and component-driven — my experience, projects and skills in 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshay0545&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay0545&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akshay0545&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" />
 
 <br/>
 
-<img height="165" src="https://streak-stats.demolab.com?user=Akshay0545&theme=tokyonight&hide_border=true" />
+<!-- <img height="180" src="https://streak-stats.demolab.com?user=Akshay0545&theme=tokyonight&hide_border=true" /> -->
+
+<!--
+  ┌─────────────────────────────────────────────────────────────────────────┐
+  │ STATS + TOP-LANGUAGES CARDS — currently disabled, here's why:           │
+  │                                                                         │
+  │ github-readme-stats.vercel.app (the shared public instance) returns     │
+  │ HTTP 503 DEPLOYMENT_PAUSED. It gets suspended regularly because the     │
+  │ whole world hammers one Vercel free-tier account. Nothing you can fix   │
+  │ from this file — the URL itself is dead.                                │
+  │                                                                         │
+  │ FIX: deploy your own instance (5 min, free, permanent):                 │
+  │   1. Fork  github.com/anuraghazra/github-readme-stats                   │
+  │   2. Create a classic GitHub PAT — no scopes needed for public repos,   │
+  │      tick `repo` only if you want private commits counted               │
+  │   3. Import the fork at vercel.com/new, add env var PAT_1 = <token>     │
+  │   4. Deploy, then swap YOUR-INSTANCE below for your Vercel domain and   │
+  │      delete these comment markers to switch the cards back on           │
+  │                                                                         │
+  │ Bonus: count_private=true only actually works on a self-hosted          │
+  │ instance — on the public one it is silently ignored.                    │
+  └─────────────────────────────────────────────────────────────────────────┘
+
+<img height="165" src="https://YOUR-INSTANCE.vercel.app/api?username=Akshay0545&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="165" src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=Akshay0545&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+-->
 
 </div>
+
 
 ---
 
