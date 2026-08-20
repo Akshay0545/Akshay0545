@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Kashyap&fontSize=54&fontColor=ffffff&fontAlignY=35&desc=Backend%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Engineering&descAlignY=57&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Kashyap&fontSize=54&fontColor=ffffff&fontAlignY=35&desc=%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Engineering&descAlignY=57&descSize=18" width="100%" />
 
 <a href="https://github.com/Akshay0545">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=SDE+Backend+Intern+%40+ATI+Motors;B.Tech+ECE+%40+IIIT+Nagpur;I+build+APIs%2C+real-time+systems+%26+AI+tools;300%2B+DSA+problems+solved" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=EX-SDE+Intern+%40+ATI+Motors;B.Tech+ECE+%40+IIIT+Nagpur;I+build+APIs%2C+real-time+systems+%26+AI+tools;500%2B+DSA+problems+solved" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -31,15 +31,15 @@ Backend Engineering  ×  Full-Stack Development  ×  AI Engineering
 - ⚙️ Daily drivers: **FastAPI · Node.js · PostgreSQL · MongoDB · React**
 - 🤖 Working with **MCP servers, Ollama, LLM APIs & agentic workflows**
 - 📊 Into **API design, database optimization & scalable architecture**
-- 🧩 **300+ DSA problems** solved across LeetCode, Codeforces & CodeChef
+- 🧩 **500+ DSA problems** solved across LeetCode, Codeforces & CodeChef
 - 💬 Happy to talk about **backend architecture, AI engineering & system design**
 
 ---
 
 ## 💼 Experience
 
-### 🚗 SDE Backend Intern — ATI Motors
-`Nov 2025 – Present` · *Backend systems, AI tooling & data workflows*
+### 🚗 SDE Intern — ATI Motors
+`Nov 2025 – July 2026` · *Backend systems, AI tooling & data workflows*
 
 | Impact | What I built |
 | :--- | :--- |
