@@ -1,327 +1,266 @@
-# Hi, I'm Akshay Kashyap 👋
+<div align="center">
 
-### Software Engineer | Backend • Full-Stack • AI
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Kashyap&fontSize=54&fontColor=ffffff&fontAlignY=35&desc=Backend%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Engineering&descAlignY=57&descSize=18" width="100%" />
 
-I'm a **B.Tech ECE student at IIIT Nagpur** and currently working as an **SDE Backend Intern at ATI Motors**.
+<a href="https://github.com/Akshay0545">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=SDE+Backend+Intern+%40+ATI+Motors;B.Tech+ECE+%40+IIIT+Nagpur;I+build+APIs%2C+real-time+systems+%26+AI+tools;300%2B+DSA+problems+solved" alt="Typing SVG" />
+</a>
 
-I enjoy building software that goes beyond the UI — from **REST APIs and databases to real-time systems, automation workflows and AI-powered applications**.
+<br/>
 
-Currently exploring the intersection of:
+<a href="https://portfolio-chi-rust-gcz25ir3ca.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/Akshay0545"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:akshaykashyap7879@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=Akshay0545&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS" />
 
-**Backend Engineering × Full-Stack Development × AI Engineering**
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🔭 Currently working on **backend systems, AI applications & automation**
-* ⚙️ Building with **FastAPI, Node.js, PostgreSQL, MongoDB & React**
-* 🤖 Working with **MCP, Ollama, LLMs & AI APIs**
-* 📊 Interested in **backend architecture, APIs, databases & scalable systems**
-* 🧩 Enjoy solving **Data Structures & Algorithms** problems
-* 🏆 Solved **300+ DSA problems** across LeetCode, Codeforces & CodeChef
-* 🎓 B.Tech in **Electronics & Communication Engineering — IIIT Nagpur**
+I'm a **B.Tech ECE student at IIIT Nagpur**, currently working as an **SDE Backend Intern at ATI Motors**.
+
+I enjoy building the parts of software that live *behind* the UI — REST APIs, databases, real-time systems, automation pipelines and AI-powered tooling. Right now I'm working at the intersection of:
+
+```
+Backend Engineering  ×  Full-Stack Development  ×  AI Engineering
+```
+
+- 🔭 Building **production backend systems, AI applications & data workflows**
+- ⚙️ Daily drivers: **FastAPI · Node.js · PostgreSQL · MongoDB · React**
+- 🤖 Working with **MCP servers, Ollama, LLM APIs & agentic workflows**
+- 📊 Into **API design, database optimization & scalable architecture**
+- 🧩 **300+ DSA problems** solved across LeetCode, Codeforces & CodeChef
+- 💬 Happy to talk about **backend architecture, AI engineering & system design**
 
 ---
 
-# 💼 What I Do
+## 💼 Experience
 
-### Backend Engineering
+### 🚗 SDE Backend Intern — ATI Motors
+`Nov 2025 – Present` · *Backend systems, AI tooling & data workflows*
 
-I enjoy designing the part of an application that users don't directly see:
+| Impact | What I built |
+| :--- | :--- |
+| **↓ 60%** manual lookup effort | **MCP-based chatbot** built on an MCP Server + Ollama Qwen 3B |
+| **↓ 70%** reporting overhead | Automated **20+ reporting workflows** with Apache Airflow |
+| **↑ 40%** dashboard retrieval speed | Designed & optimized **10+ complex PostgreSQL queries** for Grafana |
+| Real-time serving | **FastAPI REST APIs** exposing optimized query results to the chatbot |
 
-* REST API development
-* Authentication & authorization
-* Database design & optimization
-* PostgreSQL & MongoDB
-* Real-time communication
-* Backend automation
-* API integration
+### ⚖️ Frontend Intern — Law Vriksh
+`Aug 2025 – Oct 2025` · *Production React interfaces*
 
-### AI Engineering
-
-I'm particularly interested in using AI where it actually improves a product:
-
-* LLM-powered applications
-* MCP servers
-* Ollama
-* Gemini / other AI APIs
-* AI-assisted workflows
-* Automation
-
-### Full-Stack Development
-
-I build complete applications from frontend to backend:
-
-`React` → `API` → `Node/FastAPI` → `Database`
+| Impact | What I built |
+| :--- | :--- |
+| **+20** Lighthouse points | Performance tuning across production frontend workflows |
+| **↓ 30%** page load time | Code splitting, lazy loading & asset optimization |
+| Data-driven UI | **React.js · TypeScript · Redux · Context API** + REST integration |
 
 ---
 
-# 💼 Experience
+## 🚀 Featured Projects
 
-### SDE Backend Intern — ATI Motors
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Nov 2025 – Present**
+### 🎥 Nexus Live
+**Real-time video conferencing platform**
 
-Working on production backend systems, AI-powered tools and data workflows.
+WebRTC + Socket.io video calling with JWT auth, guest meeting access and meeting history.
 
-* 🤖 Built and deployed an **MCP-based chatbot** using MCP Server and Ollama Qwen 3B, reducing manual lookup effort by **60%**
-* ⚙️ Automated **20+ reporting workflows** using Apache Airflow, reducing manual reporting overhead by **70%**
-* 🗄️ Designed and optimized **10+ complex PostgreSQL queries**, improving Grafana dashboard retrieval time by **40%**
-* 🚀 Built **FastAPI REST APIs** to serve optimized query results and support real-time chatbot interactions
+`React` `Node.js` `Express` `Socket.io` `WebRTC` `MongoDB` `JWT`
 
-### Frontend Intern — Law Vriksh
+[**Live Demo**](https://nexus-live-ten.vercel.app/) · [**Code**](https://github.com/Akshay0545/Nexus-Live)
 
-**Aug 2025 – Oct 2025**
+</td>
+<td width="50%" valign="top">
 
-* Built data-driven interfaces using **React.js, TypeScript, Redux & Context API**
-* Integrated REST APIs across production frontend workflows
-* Improved Lighthouse performance by **20+ points**
-* Reduced page load time by **30%** through code splitting, lazy loading and asset optimization
+### 💰 PriceWise
+**Amazon price tracking & alerts**
 
----
+Scrapes product pages on a schedule and emails users the moment a tracked price drops.
 
-# 🚀 Featured Projects
+`Next.js` `React` `Web Scraping` `MongoDB` `Nodemailer`
 
-These are some of the projects I've built while learning and applying full-stack engineering concepts.
+[**Code**](https://github.com/Akshay0545/PriceWise)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-## 🎥 Nexus Live
+### 🤖 Minutes-AI
+**AI meeting transcript summarizer**
 
-### Real-Time Video Conferencing Platform
+Turns raw meeting transcripts into structured summaries, then shares them via email or a public link.
 
-**React.js • Node.js • Express.js • Socket.io • MongoDB • JWT • WebRTC**
+`React` `Node.js` `Express` `MongoDB` `Groq` `Nodemailer`
 
-A full-stack video conferencing application designed for real-time communication and collaboration.
+[**Code**](https://github.com/Akshay0545/Minutes-AI)
 
-### Highlights
+</td>
+<td width="50%" valign="top">
 
-* 📹 Real-time video conferencing
-* 🔌 Real-time communication with Socket.io
-* 🔐 JWT-based authentication
-* 👤 Guest meeting access
-* 📋 Meeting history
-* 🗄️ MongoDB + Mongoose
-* 🎨 React + Material UI + Tailwind CSS
-* 📱 Responsive interface
+### 🎓 StudyNotion
+**Full-stack EdTech platform**
 
-**Repository:**
-https://github.com/Akshay0545/Nexus-Live
+Course marketplace with separate student and instructor workflows, auth and media handling.
 
-**Live:**
-https://nexus-live-ten.vercel.app/
+`React` `Node.js` `Express` `MongoDB`
 
----
+[**Live Demo**](https://studynotion-mern.vercel.app/) · [**Code**](https://github.com/Akshay0545/Edtech-Platform)
 
-## 💰 PriceWise
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Amazon Price Tracking & Alert Platform
+### 🚀 ElevateHub
+**Startup ↔ investor networking**
 
-**Next.js • React • Web Scraping • MongoDB • Nodemailer**
+Discovery platform connecting founders and investors, with profiles and onboarding flows.
 
-A price-tracking application built to help users monitor products and receive notifications when prices change.
+`React` `JavaScript` `Tailwind CSS`
 
-### Highlights
+[**Live Demo**](https://landing-page-kohl-three-92.vercel.app/) · [**Code**](https://github.com/Akshay0545/ElevateHub)
 
-* 🔎 Product price tracking
-* 📊 Product information management
-* 🔔 Automated price alerts
-* 📧 Email notifications
-* ⚡ Next.js-based application
-* 🎨 Responsive modern interface
+</td>
+<td width="50%" valign="top">
 
-**Repository:**
-https://github.com/Akshay0545/PriceWise
+### 🌐 Portfolio
+**Personal developer portfolio**
 
----
+Fast, responsive and component-driven — my experience, projects and skills in one place.
 
-## 🌐 Portfolio
+`React` `TypeScript` `Vite` `Tailwind CSS`
 
-### Personal Developer Portfolio
+[**Live Demo**](https://portfolio-chi-rust-gcz25ir3ca.vercel.app/) · [**Code**](https://github.com/Akshay0545/Portfolio)
 
-**React • TypeScript • Vite • Tailwind CSS**
-
-My personal portfolio showcasing my experience, projects, skills and work.
-
-Built with a focus on:
-
-* ⚡ Fast Vite-based development
-* 🎨 Responsive UI
-* 🧩 Reusable React components
-* 💻 TypeScript
-* 🎯 Clean developer-focused presentation
-
-**Repository:**
-https://github.com/Akshay0545/Portfolio
-
-**Live:**
-https://portfolio-chi-rust-gcz25ir3ca.vercel.app/
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎓 EdTech Platform
+## 🛠️ Tech Stack
 
-### StudyNotion — Full-Stack EdTech Application
+<div align="center">
 
-**React • Node.js • Express.js • MongoDB • JavaScript**
+**Languages**
 
-A full-stack educational platform designed around online learning, courses and user interaction.
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-### Highlights
+**Backend**
 
-* 📚 Course-focused learning platform
-* 👨‍🏫 Student/instructor workflows
-* 🔐 Authentication
-* 🗄️ Backend + database integration
-* 📱 Responsive frontend
-* 🚀 Deployed application
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white)
 
-**Repository:**
-https://github.com/Akshay0545/Edtech-Platform
+**Frontend**
 
-**Live:**
-https://studynotion-mern.vercel.app/
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 
----
+**Databases**
 
-## 🚀 ElevateHub
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### Startup & Investor Networking Platform
+**AI & Data**
 
-**React • JavaScript • Tailwind CSS**
+![MCP](https://img.shields.io/badge/MCP-6E56CF?style=flat-square&logo=anthropic&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
+![Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-A platform designed to connect **startup founders and investors** and make discovering opportunities easier.
+**Tools**
 
-### Highlights
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-* 👤 Founder profiles
-* 💼 Investor profiles
-* 🤝 Startup-investor discovery
-* 📝 Membership / onboarding
-* 📰 Startup ecosystem insights
-* 📱 Responsive design
-
-**Repository:**
-https://github.com/Akshay0545/ElevateHub
-
-**Live:**
-https://landing-page-kohl-three-92.vercel.app/
-
----
-
-## 🤖 Minutes-AI
-
-### AI-Powered Meeting Transcript Summarization
-
-**React • Node.js • Express • MongoDB • Groq • Nodemailer**
-
-An AI-powered application that turns meeting transcripts into useful summaries and makes them easier to share.
-
-### Highlights
-
-* 🧠 AI-powered transcript summarization
-* ⚙️ Node.js + Express backend
-* 🗄️ MongoDB
-* 📧 Email sharing
-* 🔗 Shareable links
-* ⚡ React frontend
-
-**Repository:**
-https://github.com/Akshay0545/Minutes-AI
+</div>
 
 ---
 
-# 🛠️ Tech Stack
+## 📊 GitHub Stats
 
-### Languages
+<div align="center">
 
-`C++` `C` `Java` `JavaScript` `TypeScript` `SQL`
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akshay0545&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay0545&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-### Frontend
+<br/>
 
-`React.js` `Redux` `Context API` `Tailwind CSS` `Material UI` `Framer Motion`
+<img height="165" src="https://streak-stats.demolab.com?user=Akshay0545&theme=tokyonight&hide_border=true" />
 
-### Backend
-
-`FastAPI` `Node.js` `Express.js` `REST APIs` `Socket.io`
-
-### Databases
-
-`PostgreSQL` `MongoDB` `MongoDB Atlas` `MySQL`
-
-### AI & Data
-
-`MCP` `Ollama` `Gemini API` `Groq` `Apache Airflow` `Grafana`
-
-### Tools
-
-`Git` `GitHub` `Docker` `Postman` `Vercel` `Render` `VS Code`
+</div>
 
 ---
 
-# 🧠 Problem Solving
+## 🧠 Problem Solving
 
-I regularly practice Data Structures & Algorithms and competitive programming.
+<div align="center">
 
-### 300+ Problems Solved
+**300+ problems solved** across LeetCode · Codeforces · CodeChef
 
-**LeetCode • Codeforces • CodeChef**
+`Arrays` · `Strings` · `Trees` · `Graphs` · `Recursion` · `Dynamic Programming` · `Greedy`
 
-Currently strengthening:
-
-`Arrays` `Strings` `Trees` `Graphs` `Recursion` `Dynamic Programming` `Greedy` `Algorithms`
+</div>
 
 ---
 
-# 🎓 Education
+## 🎓 Education
 
-### Indian Institute of Information Technology, Nagpur
+**Indian Institute of Information Technology, Nagpur**
+B.Tech — Electronics & Communication Engineering · `2022 – 2026`
 
-**B.Tech — Electronics & Communication Engineering**
+<details>
+<summary><b>Relevant coursework</b></summary>
 
-**2022 – Present**
+<br/>
 
-Relevant coursework:
+`Data Structures & Algorithms` · `DBMS` · `Object-Oriented Programming` · `Computer Architecture` · `Computer Networks` · `Embedded Systems`
 
-`Data Structures & Algorithms`
-`DBMS`
-`OOP`
-`Computer Architecture`
-`Computer Networking`
-`Embedded Systems`
+</details>
 
 ---
 
-# 📊 GitHub Activity
+## 🤝 Let's Connect
 
-![Akshay's GitHub stats](https://github-readme-stats.vercel.app/api?username=Akshay0545\&show_icons=true\&theme=tokyonight\&hide_border=true)
+I'm always up for a conversation about **backend engineering, AI, system design or open source** — if you're building something interesting, reach out.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay0545\&layout=compact\&theme=tokyonight\&hide_border=true)
+<div align="center">
 
----
+<a href="mailto:akshaykashyap7879@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://portfolio-chi-rust-gcz25ir3ca.vercel.app/"><img src="https://img.shields.io/badge/View_Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 
-# 🤝 Let's Connect
+<br/><br/>
 
-I'm always interested in discussing:
+> ### ⚡ Build. Break. Debug. Learn.
+> *I like understanding how things work under the hood — and then building them better.*
 
-**Backend Engineering • AI • Full-Stack Development • System Design • Open Source**
+⭐ Feel free to explore my repositories
 
-If you're building something interesting, feel free to reach out.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
 
-<p align="left">
-  <a href="https://github.com/Akshay0545">
-    <img src="https://img.shields.io/badge/GitHub-Akshay0545-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:akshaykashyap7879@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-### ⚡ Build. Break. Debug. Learn.
-
-> I like understanding how things work under the hood — and then building them better.
-
-⭐ Feel free to explore my repositories.
+</div>
