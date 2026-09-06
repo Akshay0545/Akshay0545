@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Kashyap&fontSize=54&fontColor=ffffff&fontAlignY=35&desc=%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Engineering&descAlignY=57&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Kashyap&fontSize=54&fontColor=ffffff&fontAlignY=35&desc=Backend%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20Engineering&descAlignY=57&descSize=18" width="100%" />
 
 <a href="https://github.com/Akshay0545">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=EX-SDE+Intern+%40+ATI+Motors;B.Tech+ECE+%40+IIIT+Nagpur;I+build+APIs%2C+real-time+systems+%26+AI+tools;500%2B+DSA+problems+solved" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Ex-SDE+Intern+%40+ATI+Motors;B.Tech+ECE%2C+IIIT+Nagpur+'26;I+build+APIs%2C+real-time+systems+%26+AI+tools;500%2B+DSA+problems+solved" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,9 +19,9 @@
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech ECE student at IIIT Nagpur**, currently working as an **SDE Backend Intern at ATI Motors**.
+I'm a **B.Tech ECE graduate from IIIT Nagpur (Class of 2026)**, most recently an **SDE Backend Intern at ATI Motors**.
 
-I enjoy building the parts of software that live *behind* the UI — REST APIs, databases, real-time systems, automation pipelines and AI-powered tooling. Right now I'm working at the intersection of:
+I enjoy building the parts of software that live *behind* the UI — REST APIs, databases, real-time systems, automation pipelines and AI-powered tooling. I work at the intersection of:
 
 ```
 Backend Engineering  ×  Full-Stack Development  ×  AI Engineering
@@ -39,16 +39,18 @@ Backend Engineering  ×  Full-Stack Development  ×  AI Engineering
 ## 💼 Experience
 
 ### 🚗 SDE Intern — ATI Motors
-`Nov 2025 – July 2026` · *Backend systems, AI tooling & data workflows*
+
+`Nov 2025 – Jul 2026` · *Backend systems, AI tooling & data workflows*
 
 | Impact | What I built |
 | :--- | :--- |
-| **↓ 60%** manual lookup effort | **MCP-based chatbot** built on an MCP Server + Ollama Qwen 3B |
+| **↓ 60%** manual lookup effort | **MCP-based chatbot** built on an MCP Server + Ollama (Qwen2.5 3B) |
 | **↓ 70%** reporting overhead | Automated **20+ reporting workflows** with Apache Airflow |
 | **↑ 40%** dashboard retrieval speed | Designed & optimized **10+ complex PostgreSQL queries** for Grafana |
 | Real-time serving | **FastAPI REST APIs** exposing optimized query results to the chatbot |
 
 ### ⚖️ Frontend Intern — Law Vriksh
+
 `Aug 2025 – Oct 2025` · *Production React interfaces*
 
 | Impact | What I built |
@@ -66,6 +68,7 @@ Backend Engineering  ×  Full-Stack Development  ×  AI Engineering
 <td width="50%" valign="top">
 
 ### 🎥 Nexus Live
+
 **Real-time video conferencing platform**
 
 WebRTC + Socket.io video calling with JWT auth, guest meeting access and meeting history.
@@ -78,6 +81,7 @@ WebRTC + Socket.io video calling with JWT auth, guest meeting access and meeting
 <td width="50%" valign="top">
 
 ### 💰 PriceWise
+
 **Amazon price tracking & alerts**
 
 Scrapes product pages on a schedule and emails users the moment a tracked price drops.
@@ -92,6 +96,7 @@ Scrapes product pages on a schedule and emails users the moment a tracked price 
 <td width="50%" valign="top">
 
 ### 🤖 Minutes-AI
+
 **AI meeting transcript summarizer**
 
 Turns raw meeting transcripts into structured summaries, then shares them via email or a public link.
@@ -104,6 +109,7 @@ Turns raw meeting transcripts into structured summaries, then shares them via em
 <td width="50%" valign="top">
 
 ### 🎓 StudyNotion
+
 **Full-stack EdTech platform**
 
 Course marketplace with separate student and instructor workflows, auth and media handling.
@@ -118,6 +124,7 @@ Course marketplace with separate student and instructor workflows, auth and medi
 <td width="50%" valign="top">
 
 ### 🚀 ElevateHub
+
 **Startup ↔ investor networking**
 
 Discovery platform connecting founders and investors, with profiles and onboarding flows.
@@ -130,6 +137,7 @@ Discovery platform connecting founders and investors, with profiles and onboardi
 <td width="50%" valign="top">
 
 ### 🌐 Portfolio
+
 **Personal developer portfolio**
 
 Fast, responsive and component-driven — my experience, projects and skills in one place.
@@ -153,6 +161,7 @@ Fast, responsive and component-driven — my experience, projects and skills in 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -163,7 +172,7 @@ Fast, responsive and component-driven — my experience, projects and skills in 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-6DB33F?style=flat-square&logo=swagger&logoColor=white)
 
 **Frontend**
 
@@ -206,39 +215,9 @@ Fast, responsive and component-driven — my experience, projects and skills in 
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akshay0545&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" />
-
-<br/>
-
-<!-- <img height="180" src="https://streak-stats.demolab.com?user=Akshay0545&theme=tokyonight&hide_border=true" /> -->
-
-<!--
-  ┌─────────────────────────────────────────────────────────────────────────┐
-  │ STATS + TOP-LANGUAGES CARDS — currently disabled, here's why:           │
-  │                                                                         │
-  │ github-readme-stats.vercel.app (the shared public instance) returns     │
-  │ HTTP 503 DEPLOYMENT_PAUSED. It gets suspended regularly because the     │
-  │ whole world hammers one Vercel free-tier account. Nothing you can fix   │
-  │ from this file — the URL itself is dead.                                │
-  │                                                                         │
-  │ FIX: deploy your own instance (5 min, free, permanent):                 │
-  │   1. Fork  github.com/anuraghazra/github-readme-stats                   │
-  │   2. Create a classic GitHub PAT — no scopes needed for public repos,   │
-  │      tick `repo` only if you want private commits counted               │
-  │   3. Import the fork at vercel.com/new, add env var PAT_1 = <token>     │
-  │   4. Deploy, then swap YOUR-INSTANCE below for your Vercel domain and   │
-  │      delete these comment markers to switch the cards back on           │
-  │                                                                         │
-  │ Bonus: count_private=true only actually works on a self-hosted          │
-  │ instance — on the public one it is silently ignored.                    │
-  └─────────────────────────────────────────────────────────────────────────┘
-
-<img height="165" src="https://YOUR-INSTANCE.vercel.app/api?username=Akshay0545&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="165" src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=Akshay0545&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
--->
+<img src="https://streak-stats.demolab.com?user=Akshay0545&theme=tokyonight&hide_border=true&v=2" alt="GitHub streak" />
 
 </div>
-
 
 ---
 
@@ -246,7 +225,7 @@ Fast, responsive and component-driven — my experience, projects and skills in 
 
 <div align="center">
 
-**300+ problems solved** across LeetCode · Codeforces · CodeChef
+**500+ problems solved** across LeetCode · Codeforces · CodeChef
 
 `Arrays` · `Strings` · `Trees` · `Graphs` · `Recursion` · `Dynamic Programming` · `Greedy`
 
